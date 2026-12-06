@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local documentation build and example databases
+/docs/_build/
+/tutorial_sqlite
+/tutorial_duckdb
+/tutorial.sqlite3
+/tutorial.duckdb

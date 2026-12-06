@@ -1,0 +1,10 @@
+div.sphinxsidebarwrapper p.logo {
+    margin-bottom: 6px;
+}
+
+div.sphinxsidebarwrapper img.logo {
+    display: block;
+    width: 84px;
+    height: auto;
+    margin-inline: auto;
+}

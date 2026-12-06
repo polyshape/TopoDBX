@@ -1,0 +1,40 @@
+[project]
+name = "topodbx"
+version = "0.1.0"
+description = "Persistence for TopoNetX combinatorial complexes"
+readme = "README.rst"
+authors = [
+    { name = "Theodore Papamarkou" }
+]
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["toponetx>=0.2,<0.3"]
+
+[project.optional-dependencies]
+duckdb = [
+    "duckdb>=2.0,<3",
+]
+typedb = [
+    "typedb-driver>=3.12,<4",
+]
+postgresql = [
+    "psycopg[binary]>=3.2,<4",
+]
+mysql = [
+    "mysql-connector-python>=9,<10",
+]
+neo4j = [
+    "neo4j>=6,<7",
+]
+
+[project.urls]
+Source = "https://github.com/polyshape/TopoDBX"
+Documentation = "https://polyshape.github.io/TopoDBX/"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+docs = ["sphinx>=8.2,<9"]

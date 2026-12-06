@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 96 96"
+     role="img" aria-labelledby="title description">
+  <title id="title">TopoDBX</title>
+  <desc id="description">A triangular cell with three vertices sits on a database stack.</desc>
+
+  <rect x="2" y="2" width="92" height="92" rx="23" fill="#6165AD"/>
+
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M25 47v17c0 7 10 13 23 13s23-6 23-13V47Z"
+          fill="#6165AD" stroke="#949BDD"/>
+    <path d="M25 52c0 7 10 13 23 13s23-6 23-13"
+          fill="none" stroke="#949BDD"/>
+    <path d="M48 21 25 47h46Z" fill="#D69D0D" stroke="#FFC545"/>
+  </g>
+
+  <circle cx="25" cy="47" r="4.5" fill="#FFC545"/>
+  <circle cx="71" cy="47" r="4.5" fill="#FFC545"/>
+  <circle cx="48" cy="21" r="5.5" fill="#FFC545"/>
+</svg>

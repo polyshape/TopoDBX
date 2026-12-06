@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320"
+     role="img" aria-labelledby="title description">
+  <title id="title">Transit combinatorial complex and segment incidence</title>
+  <desc id="description">
+    The route connects Market (A), Museum (B), Central (C), Park (D), and
+    Library (E) in that order. Hilltop (F) is isolated. The West service
+    area contains A, B, and C. The East service area contains B, C, and D.
+    In the inset, the row for segment B–C has a 1 under both West and East.
+  </desc>
+  <style>
+    svg { font-family: system-ui, sans-serif; fill: #6165AD; }
+    .heading { font-size: 21px; font-weight: 650; }
+    .label { font-size: 16px; font-weight: 650; }
+    .detail { font-size: 15px; }
+    .west-area { fill: #949BDD; fill-opacity: .13; stroke: #6165AD; stroke-width: 2; }
+    .east-area { fill: #FFC545; fill-opacity: .13; stroke: #D69D0D; stroke-width: 2; stroke-dasharray: 7 5; }
+    .segment { stroke: #6165AD; stroke-width: 4; stroke-linecap: round; }
+    .selected { stroke: #D69D0D; stroke-width: 7; }
+    .stop { fill: #6165AD; stroke: #949BDD; stroke-width: 2; }
+    .stop-id { fill: #FFC545; font-size: 14px; font-weight: 650; text-anchor: middle; }
+    .entry { font-size: 20px; font-weight: 650; text-anchor: middle; }
+  </style>
+
+  <rect x="1" y="1" width="898" height="318" rx="19"
+        fill="none" stroke="#949BDD" stroke-opacity=".5"/>
+  <text class="heading" x="34" y="63">Transit stops and service areas</text>
+
+  <rect class="west-area" x="52" y="82" width="278" height="115" rx="31"/>
+  <rect class="east-area" x="150" y="103" width="283" height="108" rx="31"/>
+  <text class="label" x="74" y="113">West</text>
+  <text class="label" x="406" y="132" text-anchor="end">East</text>
+
+  <path class="segment" d="M 96,150 H 507"/>
+  <path class="segment selected" d="M 192,150 H 288"/>
+  <g class="stop">
+    <circle cx="96" cy="150" r="13"/>
+    <circle cx="192" cy="150" r="13"/>
+    <circle cx="288" cy="150" r="13"/>
+    <circle cx="384" cy="150" r="13"/>
+    <circle cx="507" cy="150" r="13"/>
+    <circle cx="96" cy="241" r="13"/>
+  </g>
+  <g class="stop-id">
+    <text x="96" y="155">A</text>
+    <text x="192" y="155">B</text>
+    <text x="288" y="155">C</text>
+    <text x="384" y="155">D</text>
+    <text x="507" y="155">E</text>
+    <text x="96" y="246">F</text>
+  </g>
+  <g class="detail" text-anchor="middle">
+    <text x="96" y="183">Market</text>
+    <text x="192" y="183">Museum</text>
+    <text x="288" y="183">Central</text>
+    <text x="384" y="183">Park</text>
+    <text x="507" y="183">Library</text>
+  </g>
+  <text class="detail" x="118" y="246">Hilltop</text>
+
+  <g class="detail">
+    <circle class="stop" cx="40" cy="283" r="7"/>
+    <text x="54" y="288">Rank 0 stop</text>
+    <path class="segment" d="M 162,283 H 183"/>
+    <text x="195" y="288">Rank 1 segment</text>
+    <rect class="west-area" x="348" y="276" width="21" height="14" rx="4"/>
+    <rect class="east-area" x="376" y="276" width="21" height="14" rx="4"/>
+    <text x="409" y="288">Rank 2 service areas</text>
+  </g>
+
+  <rect x="575" y="33" width="291" height="254" rx="16"
+        fill="#949BDD" fill-opacity=".06" stroke="#949BDD" stroke-opacity=".5"/>
+  <text class="heading" x="597" y="75">Segment incidence</text>
+  <text class="detail" x="597" y="104">Rank 1 → rank 2</text>
+
+  <text class="detail" x="606" y="146">Segment</text>
+  <text class="label" x="724" y="146" text-anchor="middle">West</text>
+  <text class="label" x="804" y="146" text-anchor="middle">East</text>
+  <rect x="597" y="156" width="247" height="51" rx="8"
+        fill="none" stroke="#949BDD" stroke-opacity=".65"/>
+  <path d="M 684,156 V 207 M 764,156 V 207" stroke="#949BDD" stroke-opacity=".65"/>
+  <path class="segment selected" d="M 609,182 H 623"/>
+  <text class="label" x="635" y="188">B–C</text>
+  <rect x="704" y="166" width="40" height="31" rx="7" fill="#949BDD" fill-opacity=".12"/>
+  <rect x="784" y="166" width="40" height="31" rx="7" fill="#FFC545" fill-opacity=".20"/>
+  <text class="entry" x="724" y="189">1</text>
+  <text class="entry" x="804" y="189">1</text>
+  <text class="detail" x="597" y="241">1 means the area contains</text>
+  <text class="detail" x="597" y="262">both stops of the segment.</text>
+</svg>

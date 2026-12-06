@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420"
+     role="img" aria-labelledby="title description">
+  <title id="title">The TopoNetX tutorial complex and its rank-1 to rank-2 incidence</title>
+  <desc id="description">
+    Six numbered vertices, three rank-1 edges, and two shaded rank-2 cells.
+    Vertices 2 and 4 belong to both enclosures. Vertex 6 belongs to the amber
+    enclosure and has no rank-1 edge. The incidence matrix shows that edges
+    {1, 2} and {1, 3} belong to {1, 2, 3, 4}; all other entries are zero.
+  </desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #6165AD; }
+    .heading { font-size: 22px; font-weight: 650; }
+    .label { font-size: 17px; font-weight: 650; }
+    .legend { font-size: 15px; }
+    .edge { stroke: #6165AD; stroke-width: 4; stroke-linecap: round; }
+    .vertex { fill: #6165AD; stroke: #949BDD; stroke-width: 2; }
+    .entry { font-size: 20px; font-weight: 570; text-anchor: middle; }
+  </style>
+
+  <rect x="1" y="1" width="958" height="418" rx="19"
+        fill="none" stroke="#949BDD" stroke-opacity=".5"/>
+  <text class="heading" x="36" y="54">Combinatorial complex</text>
+
+  <path d="M 93,204 C 88,156 123,122 181,116 L 288,106
+           C 327,103 358,123 371,163 L 395,242
+           C 413,288 388,320 343,334 L 214,353
+           C 152,362 114,330 103,287 Z"
+        fill="#949BDD" fill-opacity=".13" stroke="#6165AD" stroke-width="2.5"/>
+  <path d="M 263,151 C 279,115 321,114 355,132 L 464,172
+           C 504,188 529,227 505,260 C 487,290 449,300 409,307
+           L 327,303 C 283,306 254,282 248,250 C 242,213 245,183 263,151 Z"
+        fill="#FFC545" fill-opacity=".13" stroke="#D69D0D" stroke-width="2.5"
+        stroke-dasharray="7 5"/>
+  <text class="label" x="137" y="158">{1, 2, 3, 4}</text>
+  <text class="label" x="449" y="269" text-anchor="middle">{2, 4, 6}</text>
+
+  <path class="edge" d="M 154,209 L 303,153 M 154,209 L 181,286 M 303,153 L 446,68"/>
+  <g class="vertex">
+    <circle cx="154" cy="209" r="8"/>
+    <circle cx="303" cy="153" r="8"/>
+    <circle cx="181" cy="286" r="8"/>
+    <circle cx="329" cy="262" r="8"/>
+    <circle cx="446" cy="68" r="8"/>
+    <circle cx="454" cy="216" r="8"/>
+  </g>
+  <g class="label">
+    <text x="131" y="228">1</text>
+    <text x="309" y="179">2</text>
+    <text x="191" y="309">3</text>
+    <text x="335" y="284">4</text>
+    <text x="458" y="65">5</text>
+    <text x="468" y="211">6</text>
+  </g>
+
+  <g class="legend">
+    <circle class="vertex" cx="45" cy="382" r="6"/>
+    <text x="60" y="387">Rank 0 vertex</text>
+    <line class="edge" x1="185" y1="382" x2="206" y2="382"/>
+    <text x="218" y="387">Rank 1 cell</text>
+    <rect x="340" y="375" width="23" height="14" rx="4"
+          fill="#949BDD" fill-opacity=".13" stroke="#6165AD" stroke-width="1.7"/>
+    <rect x="370" y="375" width="23" height="14" rx="4"
+          fill="#FFC545" fill-opacity=".13" stroke="#D69D0D" stroke-width="1.7"
+          stroke-dasharray="4 2.5"/>
+    <text x="405" y="387">Rank 2 cells</text>
+  </g>
+
+  <rect x="563" y="37" width="365" height="346" rx="16"
+        fill="#949BDD" fill-opacity=".06" stroke="#949BDD" stroke-opacity=".5"/>
+  <text class="heading" x="588" y="79">Rank 1 → rank 2 incidence</text>
+  <text class="legend" x="588" y="137">Rank 1 cell</text>
+  <text class="legend" x="804" y="114" text-anchor="middle">Rank 2 cells</text>
+  <text class="label" x="756" y="138" text-anchor="middle">{1, 2, 3, 4}</text>
+  <text class="label" x="853" y="138" text-anchor="middle">{2, 4, 6}</text>
+  <path d="M 719,147 H 793" stroke="#6165AD" stroke-width="2.5"/>
+  <path d="M 819,147 H 887" stroke="#D69D0D" stroke-width="2.5" stroke-dasharray="7 5"/>
+
+  <rect x="708" y="159" width="194" height="144" rx="8"
+        fill="none" stroke="#949BDD" stroke-opacity=".65"/>
+  <path d="M 805,159 V 303 M 708,207 H 902 M 708,255 H 902"
+        stroke="#949BDD" stroke-opacity=".65"/>
+  <rect x="730" y="167" width="53" height="32" rx="8" fill="#949BDD" fill-opacity=".12"/>
+  <rect x="730" y="215" width="53" height="32" rx="8" fill="#949BDD" fill-opacity=".12"/>
+  <g class="label">
+    <text x="588" y="190">{1, 2}</text>
+    <text x="588" y="238">{1, 3}</text>
+    <text x="588" y="286">{2, 5}</text>
+  </g>
+  <g class="entry">
+    <text x="756" y="190">1</text>
+    <text x="756" y="238">1</text>
+    <text x="756" y="286">0</text>
+    <text x="853" y="190">0</text>
+    <text x="853" y="238">0</text>
+    <text x="853" y="286">0</text>
+  </g>
+  <text class="legend" x="588" y="349">1 means the edge is contained in the cell.</text>
+</svg>
